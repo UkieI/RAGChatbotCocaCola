@@ -1,0 +1,21 @@
+# Bỏ môi trường ảo
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+backend/data/
+*.pyc
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# System / IDE
+.DS_Store
+*.log
+*.swp
+.vscode/
+.idea/

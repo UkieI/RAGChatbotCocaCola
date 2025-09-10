@@ -1,0 +1,18 @@
+numpy
+pillow
+python-dotenv
+
+# AI / NLP
+torch
+transformers
+google-generativeai
+
+# DB / Vector DB
+qdrant-client
+
+# Web / API
+fastapi
+uvicorn
+
+streamlit
+requests

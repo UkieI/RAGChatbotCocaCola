@@ -1,0 +1,16 @@
+tqdm
+nltk
+torch
+pandas 
+qdrant_client
+google-generativeai
+markdownify
+requests
+bs4
+dotenv
+transformers
+numpy
+fastapi
+pillow
+uvicorn
+streamlit
